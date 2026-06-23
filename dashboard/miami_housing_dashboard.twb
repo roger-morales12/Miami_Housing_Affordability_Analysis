@@ -1,0 +1,2351 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0603.1643                               -->
+<workbook original-version='18.1' source-build='2026.2.0 (20262.26.0603.1643)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IndividualControlFormatting />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location id='MiamiHousingAffordabilityAnalysis2012-2026' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='housing_master' inline='true' name='federated.0650pkc10skilx1gqgh9v0jt93sb' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='housing_master' name='textscan.0o0lbg10bmu0o613wrru51e7zvwj'>
+            <connection class='textscan' directory='C:/Users/roger/OneDrive/Documents/Portfolio/MDC Housing Affordability Project' filename='housing_master.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0o0lbg10bmu0o613wrru51e7zvwj' name='housing_master.csv' table='[housing_master#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='year' ordinal='0' />
+            <column datatype='real' name='median_household_income' ordinal='1' />
+            <column datatype='real' name='avg_mortgage_miami' ordinal='2' />
+            <column datatype='real' name='miami_home_values' ordinal='3' />
+            <column datatype='real' name='us_average_housing_cost_burden' ordinal='4' />
+            <column datatype='real' name='miami_average_housing_cost_burden' ordinal='5' />
+            <column datatype='real' name='price/income' ordinal='6' />
+            <column datatype='integer' name='income_index' ordinal='7' />
+            <column datatype='integer' name='home_value_index' ordinal='8' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[housing_master.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[housing_master.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>median_household_income</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[median_household_income]</local-name>
+            <parent-name>[housing_master.csv]</parent-name>
+            <remote-alias>median_household_income</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_mortgage_miami</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[avg_mortgage_miami]</local-name>
+            <parent-name>[housing_master.csv]</parent-name>
+            <remote-alias>avg_mortgage_miami</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>miami_home_values</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[miami_home_values]</local-name>
+            <parent-name>[housing_master.csv]</parent-name>
+            <remote-alias>miami_home_values</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>us_average_housing_cost_burden</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[us_average_housing_cost_burden]</local-name>
+            <parent-name>[housing_master.csv]</parent-name>
+            <remote-alias>us_average_housing_cost_burden</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>miami_average_housing_cost_burden</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[miami_average_housing_cost_burden]</local-name>
+            <parent-name>[housing_master.csv]</parent-name>
+            <remote-alias>miami_average_housing_cost_burden</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>price/income</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[price/income]</local-name>
+            <parent-name>[housing_master.csv]</parent-name>
+            <remote-alias>price/income</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>income_index</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[income_index]</local-name>
+            <parent-name>[housing_master.csv]</parent-name>
+            <remote-alias>income_index</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>home_value_index</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[home_value_index]</local-name>
+            <parent-name>[housing_master.csv]</parent-name>
+            <remote-alias>home_value_index</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[:Measure Names]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:home_value_index:qk]&quot;' value='Home Values' />
+          <alias key='&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:income_index:qk]&quot;' value='Household Income' />
+          <alias key='&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:miami_average_housing_cost_burden:qk]&quot;' value='Miami Average' />
+          <alias key='&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:us_average_housing_cost_burden:qk]&quot;' value='US Average' />
+        </aliases>
+      </column>
+      <column caption='housing_master.csv' datatype='table' name='[__tableau_internal_object_id__].[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]' role='measure' type='quantitative' />
+      <column caption='Avg Mortgage Miami' datatype='real' name='[avg_mortgage_miami]' role='measure' type='quantitative' />
+      <column caption='Home Value Index' datatype='integer' name='[home_value_index]' role='measure' type='quantitative' />
+      <column caption='Income Index' datatype='integer' name='[income_index]' role='measure' type='quantitative' />
+      <column caption='Median Household Income' datatype='real' name='[median_household_income]' role='measure' type='quantitative' />
+      <column caption='Miami Average Housing Cost Burden' datatype='real' name='[miami_average_housing_cost_burden]' role='measure' type='quantitative' />
+      <column caption='Miami Home Values' datatype='real' name='[miami_home_values]' role='measure' type='quantitative' />
+      <column caption='Price/Income' datatype='real' name='[price/income]' role='measure' type='quantitative' />
+      <column caption='Us Average Housing Cost Burden' datatype='real' name='[us_average_housing_cost_burden]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <column-instance column='[home_value_index]' derivation='Sum' name='[sum:home_value_index:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[income_index]' derivation='Sum' name='[sum:income_index:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[miami_average_housing_cost_burden]' derivation='Sum' name='[sum:miami_average_housing_cost_burden:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[price/income]' derivation='Sum' name='[sum:price/income:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[us_average_housing_cost_burden]' derivation='Sum' name='[sum:us_average_housing_cost_burden:qk]' pivot='key' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/roger/AppData/Local/Temp/TableauTemp/#TableauTemp_15zdkrw1h2uz1h1bqpgeb1xogx8n.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/22/2026 07:05:30 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>0</ordinal>
+              <family>housing_master.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>median_household_income</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[median_household_income]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>median_household_income</remote-alias>
+              <ordinal>1</ordinal>
+              <family>housing_master.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>avg_mortgage_miami</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[avg_mortgage_miami]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>avg_mortgage_miami</remote-alias>
+              <ordinal>2</ordinal>
+              <family>housing_master.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>miami_home_values</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[miami_home_values]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>miami_home_values</remote-alias>
+              <ordinal>3</ordinal>
+              <family>housing_master.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>us_average_housing_cost_burden</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[us_average_housing_cost_burden]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>us_average_housing_cost_burden</remote-alias>
+              <ordinal>4</ordinal>
+              <family>housing_master.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>miami_average_housing_cost_burden</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[miami_average_housing_cost_burden]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>miami_average_housing_cost_burden</remote-alias>
+              <ordinal>5</ordinal>
+              <family>housing_master.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>price/income</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[price/income]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>price/income</remote-alias>
+              <ordinal>6</ordinal>
+              <family>housing_master.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>income_index</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[income_index]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>income_index</remote-alias>
+              <ordinal>7</ordinal>
+              <family>housing_master.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>home_value_index</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[home_value_index]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>home_value_index</remote-alias>
+              <ordinal>8</ordinal>
+              <family>housing_master.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:price/income:qk]&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:income_index:qk]&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:us_average_housing_cost_burden:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:home_value_index:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:miami_average_housing_cost_burden:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='housing_master.csv' id='housing_master.csv_DE7729B6FC43440FB7A78ECDD570504C'>
+            <properties context=''>
+              <relation connection='textscan.0o0lbg10bmu0o613wrru51e7zvwj' name='housing_master.csv' table='[housing_master#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='year' ordinal='0' />
+                  <column datatype='real' name='median_household_income' ordinal='1' />
+                  <column datatype='real' name='avg_mortgage_miami' ordinal='2' />
+                  <column datatype='real' name='miami_home_values' ordinal='3' />
+                  <column datatype='real' name='us_average_housing_cost_burden' ordinal='4' />
+                  <column datatype='real' name='miami_average_housing_cost_burden' ordinal='5' />
+                  <column datatype='real' name='price/income' ordinal='6' />
+                  <column datatype='integer' name='income_index' ordinal='7' />
+                  <column datatype='integer' name='home_value_index' ordinal='8' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Indexed Growth'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Indexed Growth of Home Prices and Household Income (2012 = 100)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='housing_master' name='federated.0650pkc10skilx1gqgh9v0jt93sb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0650pkc10skilx1gqgh9v0jt93sb'>
+            <column caption='Home Value Index' datatype='integer' name='[home_value_index]' role='measure' type='quantitative' />
+            <column caption='Income Index' datatype='integer' name='[income_index]' role='measure' type='quantitative' />
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[home_value_index]' derivation='Sum' name='[sum:home_value_index:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[income_index]' derivation='Sum' name='[sum:income_index:qk]' pivot='key' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:home_value_index:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:income_index:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='quantitative' column='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:home_value_index:qk]' included-values='non-null' />
+          <slices>
+            <column>[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:home_value_index:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:income_index:qk]' field-type='quantitative' fold='true' range-type='uniform' scope='rows' synchronized='true' type='space' />
+            <encoding attr='space' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:home_value_index:qk]' field-type='quantitative' max='367' min='50' range-type='fixed' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[none:year:qk]' field-type='quantitative' max='2024' min='2012' range-type='fixed' scope='cols' type='space' />
+            <format attr='display' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:income_index:qk]' scope='rows' value='false' />
+            <format attr='title' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:home_value_index:qk]' scope='rows' value='' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:home_value_index:qk]' min='100' palette='red_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:home_value_index:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#e15759' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-markers-mode' value='all' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:income_index:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#59a14f' />
+                <format attr='mark-markers-mode' value='all' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:home_value_index:qk] + [federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:income_index:qk])</rows>
+        <cols>[federated.0650pkc10skilx1gqgh9v0jt93sb].[none:year:qk]</cols>
+      </table>
+      <simple-id uuid='{E90ED242-063A-4AEF-8CC1-22C6DCF33D37}' />
+    </worksheet>
+    <worksheet name='Miami vs US Housing Burden'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontsize='14'>Miami vs US % of Monthly Income Spent on Housing</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='housing_master' name='federated.0650pkc10skilx1gqgh9v0jt93sb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0650pkc10skilx1gqgh9v0jt93sb'>
+            <column caption='Miami Average Housing Cost Burden' datatype='real' name='[miami_average_housing_cost_burden]' role='measure' type='quantitative' />
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[miami_average_housing_cost_burden]' derivation='Sum' name='[sum:miami_average_housing_cost_burden:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[us_average_housing_cost_burden]' derivation='Sum' name='[sum:us_average_housing_cost_burden:qk]' pivot='key' type='quantitative' />
+            <column caption='Us Average Housing Cost Burden' datatype='real' name='[us_average_housing_cost_burden]' role='measure' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:miami_average_housing_cost_burden:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:us_average_housing_cost_burden:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:us_average_housing_cost_burden:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+            <encoding attr='space' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[none:year:qk]' field-type='quantitative' max='2026' min='2012' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:miami_average_housing_cost_burden:qk]' field-type='quantitative' max='0.56820042342978128' min='0.14999999999999999' range-type='fixed' scope='rows' type='space' />
+            <format attr='title' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:us_average_housing_cost_burden:qk]' scope='rows' value='' />
+            <format attr='auto-subtitle' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:us_average_housing_cost_burden:qk]' scope='rows' value='true' />
+            <format attr='display' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:us_average_housing_cost_burden:qk]' scope='rows' value='false' />
+            <format attr='title' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:miami_average_housing_cost_burden:qk]' scope='rows' value='' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:miami_average_housing_cost_burden:qk]' value='p0%' />
+            <format attr='text-format' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:us_average_housing_cost_burden:qk]' value='p0%' />
+          </style-rule>
+          <style-rule element='legend-title'>
+            <format attr='text-align' value='right' />
+            <format attr='text-align' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' id='legend-color' value='left' />
+          </style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' value='Measure Names'>
+              <formatted-text>
+                <run>Measure Names</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:miami_average_housing_cost_burden:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-markers-mode' value='all' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:us_average_housing_cost_burden:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-markers-mode' value='all' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:miami_average_housing_cost_burden:qk] + [federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:us_average_housing_cost_burden:qk])</rows>
+        <cols>[federated.0650pkc10skilx1gqgh9v0jt93sb].[none:year:qk]</cols>
+      </table>
+      <simple-id uuid='{D69DE911-D860-4639-80B2-9653D3FDC201}' />
+    </worksheet>
+    <worksheet name='Price/Income Ratio'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Home Price-to-Income Ratio</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='housing_master' name='federated.0650pkc10skilx1gqgh9v0jt93sb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0650pkc10skilx1gqgh9v0jt93sb'>
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column caption='Price/Income' datatype='real' name='[price/income]' role='measure' type='quantitative' />
+            <column-instance column='[price/income]' derivation='Sum' name='[sum:price/income:qk]' pivot='key' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:price/income:qk]' included-values='in-range'>
+            <min>4.3799999999999999</min>
+            <max>7.7000000000000002</max>
+          </filter>
+          <slices>
+            <column>[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:price/income:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:price/income:qk]' field-type='quantitative' max='8.1021171489061405' min='4.0' range-type='fixed' scope='rows' type='space' />
+            <format attr='title' class='0' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:price/income:qk]' scope='rows' value='' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:price/income:qk]' palette='red_green_diverging_10_0' reverse='true' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:price/income:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-markers-mode' value='all' />
+                <format attr='mark-color' value='#4e79a7' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:price/income:qk]</rows>
+        <cols>[federated.0650pkc10skilx1gqgh9v0jt93sb].[none:year:qk]</cols>
+      </table>
+      <simple-id uuid='{BF6B422A-2C4A-4C00-962A-D8F2C4731146}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1'>Miami Housing Affordability 2012-2026</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element='dash-text'>
+          <format attr='wrap' id='dash-text_22' value='auto' />
+          <format attr='text-align' id='dash-text_22' value='auto' />
+          <format attr='vertical-align' id='dash-text_22' value='auto' />
+        </style-rule>
+      </style>
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' preset-index='1' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='12' param='horz' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone fixed-size='984' h='98000' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+              <zone fixed-size='32' h='5000' id='8' is-fixed='true' type-v2='title' w='98400' x='800' y='1000'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone fixed-size='50' h='6250' id='18' is-fixed='true' param='horz' type-v2='layout-flow' w='98400' x='800' y='6000'>
+                <zone forceUpdate='true' h='6250' id='20' type-v2='text' w='32800' x='800' y='6000'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='10'>Income Growth </run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='12'>+97%</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='6250' id='19' type-v2='text' w='32800' x='33600' y='6000'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='10'>Home Value Growth</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='12'>+242%</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='6250' id='21' type-v2='text' w='32800' x='66400' y='6000'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='10'>Housing Cost Burden</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='12'>25% → 49%</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone fixed-size='92' forceUpdate='true' h='12500' id='22' is-fixed='true' type-v2='text' w='98400' x='800' y='12250'>
+                <formatted-text>
+                  <run bold='true' fontalignment='0' fontcolor='#000000' fontsize='11'>Key Findings</run>
+                  <run fontalignment='0'>Æ&#10;</run>
+                  <run fontalignment='0' fontcolor='#000000'>• Home values increased 242% from 2012–2026.</run>
+                  <run fontalignment='0'>Æ&#10;</run>
+                  <run fontalignment='0' fontcolor='#000000'>• Median household income increased 97% from 2012–2024.</run>
+                  <run fontalignment='0'>Æ&#10;</run>
+                  <run fontalignment='0' fontcolor='#000000'>• Housing cost burden increased from 25% to 49%.</run>
+                  <run fontalignment='0'>Æ&#10;</run>
+                  <run fontalignment='0' fontcolor='#000000'>• Miami exceeded the national housing burden by 16 percentage points in 2026.</run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone fixed-size='694' h='74250' id='3' is-fixed='true' layout-strategy-id='distribute-evenly' param='vert' type-v2='layout-flow' w='98400' x='800' y='24750'>
+                <zone h='74250' id='7' type-v2='layout-basic' w='98400' x='800' y='24750'>
+                  <zone h='37116' id='9' name='Indexed Growth' w='98400' x='800' y='24750'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='37134' id='10' name='Price/Income Ratio' w='49200' x='800' y='61866'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='37134' id='15' name='Miami vs US Housing Burden' w='49200' x='50000' y='61866'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run fontalignment='1'>Miami Housing Affordability 2012-2026</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1250' minheight='1250' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='34' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='33' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone fixed-size='32' h='5000' id='8' type-v2='title' w='98400' x='800' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='6250' id='20' type-v2='text' w='32800' x='800' y='6000'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='10'>Income Growth </run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='12'>+97%</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='6250' id='19' type-v2='text' w='32800' x='33600' y='6000'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='10'>Home Value Growth</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='12'>+242%</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='6250' id='21' type-v2='text' w='32800' x='66400' y='6000'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='10'>Housing Cost Burden</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='12'>25% → 49%</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='92' forceUpdate='true' h='12500' id='22' type-v2='text' w='98400' x='800' y='12250'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='0' fontcolor='#000000' fontsize='11'>Key Findings</run>
+                    <run fontalignment='0'>Æ&#10;</run>
+                    <run fontalignment='0' fontcolor='#000000'>• Home values increased 242% from 2012–2026.</run>
+                    <run fontalignment='0'>Æ&#10;</run>
+                    <run fontalignment='0' fontcolor='#000000'>• Median household income increased 97% from 2012–2024.</run>
+                    <run fontalignment='0'>Æ&#10;</run>
+                    <run fontalignment='0' fontcolor='#000000'>• Housing cost burden increased from 25% to 49%.</run>
+                    <run fontalignment='0'>Æ&#10;</run>
+                    <run fontalignment='0' fontcolor='#000000'>• Miami exceeded the national housing burden by 16 percentage points in 2026.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='37116' id='9' is-fixed='true' name='Indexed Growth' w='98400' x='800' y='24750'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='37134' id='10' is-fixed='true' name='Price/Income Ratio' w='49200' x='800' y='61866'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='37134' id='15' is-fixed='true' name='Miami vs US Housing Burden' w='49200' x='50000' y='61866'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{CDF7FAFB-5DB6-4008-AA49-76C48D78EBCF}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 3'>
+      <style>
+        <style-rule element='dash-text'>
+          <format attr='wrap' id='dash-text_22' value='auto' />
+          <format attr='text-align' id='dash-text_22' value='auto' />
+          <format attr='vertical-align' id='dash-text_22' value='auto' />
+        </style-rule>
+      </style>
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' preset-index='1' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='33' param='horz' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='98000' id='27' type-v2='layout-basic' w='98400' x='800' y='1000'>
+              <zone h='90875' id='20' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone h='90875' id='18' type-v2='layout-basic' w='98400' x='800' y='1000'>
+                  <zone h='64274' id='15' param='horz' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                    <zone h='64274' id='13' type-v2='layout-basic' w='98400' x='800' y='1000'>
+                      <zone h='64274' id='3' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                        <zone fixed-size='59' forceUpdate='true' h='8375' id='5' is-fixed='true' type-v2='text' w='98400' x='800' y='1000'>
+                          <formatted-text>
+                            <run fontalignment='1' fontcolor='#333333' fontsize='18'>Miami Housing Affordability 2012-2026</run>
+                          </formatted-text>
+                          <zone-style>
+                            <format attr='border-color' value='#000000' />
+                            <format attr='border-style' value='none' />
+                            <format attr='border-width' value='0' />
+                            <format attr='margin' value='4' />
+                          </zone-style>
+                        </zone>
+                        <zone fixed-size='81' h='10125' id='6' is-fixed='true' param='horz' type-v2='layout-flow' w='98400' x='800' y='9375'>
+                          <zone forceUpdate='true' h='10125' id='7' type-v2='text' w='31066' x='800' y='9375'>
+                            <formatted-text>
+                              <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='15'>Income Growth </run>
+                              <run fontalignment='1'>Æ&#10;</run>
+                              <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='20'>+97%</run>
+                            </formatted-text>
+                            <zone-style>
+                              <format attr='border-color' value='#000000' />
+                              <format attr='border-style' value='none' />
+                              <format attr='border-width' value='0' />
+                              <format attr='margin' value='4' />
+                            </zone-style>
+                          </zone>
+                          <zone forceUpdate='true' h='10125' id='8' type-v2='text' w='31066' x='31866' y='9375'>
+                            <formatted-text>
+                              <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='15'>Home Value Growth</run>
+                              <run fontalignment='1'>Æ&#10;</run>
+                              <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='20'>+242%</run>
+                            </formatted-text>
+                            <zone-style>
+                              <format attr='border-color' value='#000000' />
+                              <format attr='border-style' value='none' />
+                              <format attr='border-width' value='0' />
+                              <format attr='margin' value='4' />
+                            </zone-style>
+                          </zone>
+                          <zone forceUpdate='true' h='10125' id='9' type-v2='text' w='36266' x='62932' y='9375'>
+                            <formatted-text>
+                              <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='15'>Income Spent on Housing</run>
+                              <run fontalignment='1'>Æ&#10;</run>
+                              <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='20'>25% → 49%</run>
+                            </formatted-text>
+                            <zone-style>
+                              <format attr='border-color' value='#000000' />
+                              <format attr='border-style' value='none' />
+                              <format attr='border-width' value='0' />
+                              <format attr='margin' value='4' />
+                            </zone-style>
+                          </zone>
+                        </zone>
+                        <zone fixed-size='96' forceUpdate='true' h='13000' id='10' is-fixed='true' type-v2='text' w='98400' x='800' y='19500'>
+                          <formatted-text>
+                            <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='12' underline='true'>Key Findings</run>
+                            <run fontalignment='1'>Æ&#10;</run>
+                            <run fontalignment='1' fontcolor='#000000' fontsize='10'>Home values increased 242% from 2012–2026.</run>
+                            <run fontalignment='1'>Æ&#10;</run>
+                            <run fontalignment='1' fontcolor='#000000' fontsize='10'>Median household income increased 97% from 2012–2024.</run>
+                            <run fontalignment='1'>Æ&#10;</run>
+                            <run fontalignment='1' fontcolor='#000000' fontsize='10'>Housing cost burden increased from 25% to 49%.</run>
+                            <run fontalignment='1'>Æ&#10;</run>
+                            <run fontalignment='1' fontcolor='#000000' fontsize='10'>Miami exceeded the national housing burden by 16 percentage points in 2026.</run>
+                          </formatted-text>
+                          <zone-style>
+                            <format attr='border-color' value='#000000' />
+                            <format attr='border-style' value='none' />
+                            <format attr='border-width' value='0' />
+                            <format attr='margin' value='4' />
+                          </zone-style>
+                        </zone>
+                        <zone h='32774' id='11' name='Indexed Growth' w='98400' x='800' y='32500'>
+                          <layout-cache minheight='199' type-h='scalable' type-w='fixed' />
+                          <zone-style>
+                            <format attr='border-color' value='#000000' />
+                            <format attr='border-style' value='none' />
+                            <format attr='border-width' value='0' />
+                            <format attr='margin' value='4' />
+                          </zone-style>
+                        </zone>
+                      </zone>
+                    </zone>
+                  </zone>
+                  <zone h='26601' id='16' param='horz' type-v2='layout-flow' w='98400' x='800' y='65274'>
+                    <zone h='26601' id='17' name='Price/Income Ratio' w='48950' x='800' y='65274'>
+                      <layout-cache minwidth='130' type-h='fixed' type-w='scalable' />
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='none' />
+                        <format attr='border-width' value='0' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                    <zone h='26601' id='23' name='Miami vs US Housing Burden' w='49450' x='49750' y='65274'>
+                      <layout-cache minwidth='135' type-h='fixed' type-w='scalable' />
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='none' />
+                        <format attr='border-width' value='0' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                  </zone>
+                </zone>
+              </zone>
+              <zone forceUpdate='true' h='7125' id='26' type-v2='text' w='98400' x='800' y='91875'>
+                <formatted-text>
+                  <run bold='true' fontalignment='1' fontcolor='#555555'>Sources:</run>
+                  <run fontalignment='1' fontcolor='#555555'> Zillow Home Value Index (ZHVI) for Miami-Dade County homes value and affordability metrics; Federal Reserve Economic Data (FRED), series MHIFL12086A052NCEN, derived from U.S. Census Bureau SAIPE estimates.</run>
+                  <run fontalignment='1'>Æ&#10;</run>
+                  <run fontalignment='1' fontcolor='#555555' fontsize='8'>Monthly observations were aggregated to annual averages. Indexed values use 2012 = 100.</run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='5250' id='34' name='Indexed Growth' pane-specification-id='1' param='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' show-title='false' type-v2='color' w='14200' x='7200' y='38625' />
+        <zone h='5250' id='35' name='Miami vs US Housing Burden' pane-specification-id='1' param='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' show-title='false' type-v2='color' w='11200' x='53600' y='71375' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1250' minheight='1250' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='47' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='46' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone fixed-size='59' forceUpdate='true' h='8375' id='5' type-v2='text' w='98400' x='800' y='1000'>
+                  <formatted-text>
+                    <run fontalignment='1' fontcolor='#333333' fontsize='18'>Miami Housing Affordability 2012-2026</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='10125' id='7' type-v2='text' w='31066' x='800' y='9375'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='15'>Income Growth </run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='20'>+97%</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='10125' id='8' type-v2='text' w='31066' x='31866' y='9375'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='15'>Home Value Growth</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='20'>+242%</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='10125' id='9' type-v2='text' w='36266' x='62932' y='9375'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='15'>Income Spent on Housing</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='20'>25% → 49%</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='96' forceUpdate='true' h='13000' id='10' type-v2='text' w='98400' x='800' y='19500'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='12' underline='true'>Key Findings</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run fontalignment='1' fontcolor='#000000' fontsize='10'>Home values increased 242% from 2012–2026.</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run fontalignment='1' fontcolor='#000000' fontsize='10'>Median household income increased 97% from 2012–2024.</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run fontalignment='1' fontcolor='#000000' fontsize='10'>Housing cost burden increased from 25% to 49%.</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run fontalignment='1' fontcolor='#000000' fontsize='10'>Miami exceeded the national housing burden by 16 percentage points in 2026.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='254' h='32774' id='11' is-fixed='true' name='Indexed Growth' w='98400' x='800' y='32500'>
+                  <layout-cache minheight='199' type-h='scalable' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5250' id='34' name='Indexed Growth' pane-specification-id='1' param='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' show-title='false' type-v2='color' w='14200' x='7200' y='38625'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='205' h='26601' id='17' is-fixed='true' name='Price/Income Ratio' w='48950' x='800' y='65274'>
+                  <layout-cache minwidth='130' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='205' h='26601' id='23' is-fixed='true' name='Miami vs US Housing Burden' w='49450' x='49750' y='65274'>
+                  <layout-cache minwidth='135' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5250' id='35' name='Miami vs US Housing Burden' pane-specification-id='1' param='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' show-title='false' type-v2='color' w='11200' x='53600' y='71375'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='7125' id='26' type-v2='text' w='98400' x='800' y='91875'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#555555'>Sources:</run>
+                    <run fontalignment='1' fontcolor='#555555'> Zillow Home Value Index (ZHVI) for Miami-Dade County homes value and affordability metrics; Federal Reserve Economic Data (FRED), series MHIFL12086A052NCEN, derived from U.S. Census Bureau SAIPE estimates.</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run fontalignment='1' fontcolor='#555555' fontsize='8'>Monthly observations were aggregated to annual averages. Indexed values use 2012 = 100.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{6F21E786-8FF7-493A-BFDE-73B4582B90EA}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Indexed Growth'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]</field>
+            <field>[federated.0650pkc10skilx1gqgh9v0jt93sb].[none:year:qk]</field>
+            <field>[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:income_index:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{4C2DE6B8-BCD2-496E-ACE7-A7AE44E4D487}' />
+    </window>
+    <window class='worksheet' name='Price/Income Ratio'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0650pkc10skilx1gqgh9v0jt93sb].[sum:price/income:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]</field>
+            <field>[federated.0650pkc10skilx1gqgh9v0jt93sb].[none:year:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{5E1F2A6D-48BA-4AA2-870F-810FD031A013}' />
+    </window>
+    <window class='worksheet' name='Miami vs US Housing Burden'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0650pkc10skilx1gqgh9v0jt93sb].[none:year:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{797C7753-5021-4B7B-B069-B7A42613EDBB}' />
+    </window>
+    <window class='dashboard' name='Dashboard 2'>
+      <viewpoints>
+        <viewpoint name='Indexed Growth'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Miami vs US Housing Burden'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Price/Income Ratio'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{A453CB26-4470-47A2-B84F-0E7A9D35B341}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 3'>
+      <viewpoints>
+        <viewpoint name='Indexed Growth'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Miami vs US Housing Burden'>
+          <zoom type='entire-view' />
+          <highlight field='[federated.0650pkc10skilx1gqgh9v0jt93sb].[:Measure Names]'>
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Price/Income Ratio'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{E130667F-1F04-4F8B-9817-556F631F6F68}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 2' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAgAElEQVR4nOy9eZBcd37Y93lH33f39HTPfQCYGVwESIIEeN/LvbS74mpXqVSsJLYUp2Kn
+      VJFdSaXsuDaxlVjlshW5JOeQHUmWtVppT2lPcsnltSQBEDcHM5gTc3f39H3363fljx6CAIlr
+      iAFmgHmfqq5+8+b3+77v7/f7fl//7p9gmqaJhcU2RdxsBSwsNhPLASy2NZYDWGxrLAdYB7qu
+      31Q4Q9e59ZaVia4bNx1a07RL141KnnNjk2AajJ07RbmuXScmoNXJl+sfu1W+It6Hac9ms2De
+      nG661qRa+0hutVJGvyxjDOMjGc1GnUZTvVKAaVIuly/lZVO5Mky1XEY3zEthi8XiuvPdcoCr
+      cPK1l/nzH74MQC09ze/8038FwPiFCzcVf2F6nKr+oayfkGy0rr/zne+tQwuFC+OzNxXSaGT5
+      59/4XQpKy6Be/cWb7NrRz8Tx12kG+nA7blDMlSSnJpMfuzXJZLJy6e8P037s6FHQq4xPL1BJ
+      TDCRqHA1SquLvPzaW5w8+ha/PHGeE798lWOnzvHNb30XE3jtpz/g3//5twCYmxzl7feO89oP
+      v810snxJxms/+1vGxkb56x/8mGJiiu/96Bf85Ht/xXK+wfG3XuPM6Bh/8Zd/jWFqfO/bf8Xk
+      5AQXl5JX1edayOsKvW2w43eqKAacODvL44f3AJDLZmiWs7z+3kmK2RwvvvR13v7hX+PwBVhO
+      Zels9+OJ7MRdyxEZ/kiaqqqoEpimiVJK8Tcv/xK7aPDAU58jMTPK4cNHOHrsGMNdAV59f5pY
+      RydPHtlLJpdh5vQq51fr1FaXePal/4LJYz+n0oSaJvLSFz8DwNn3T/Gb/+C/4v33P+DwSDtT
+      sxcJnf2A2WMnce00Cem9HD89jmg0eepzX+b8Oy+Tr5s888wTvPbq6/hkBbH7CDPj55icW0Zy
+      +Xm4z8nZE++xdKLIfU9+nlwm+1GCZJNcMk9xapTzJT+2x+9nZmqOF557ktdff51nnnkGf3sP
+      n3+xh4tjJ1iui6SKCl/4wvOcfv3HrFTh2c9+GeUnPwGgf2gf/UPw7svfRxCFS4957nNfplHJ
+      M7/yDifOTPKVX/0CDjXFT9/6gM+/8ByG1mB+bp7SwiiGvxulqROPRddV0tYvwDV4+P4dnDg3
+      S1OQcK7lUqVcAVHELttwGEWW8008oSgvvPg5opEwn/nsZyikE9QqFT6qLOl8cPokJ0+eJFeu
+      c/boKZ79ykt85aUvMX76BLVaFYBqrYYo25FEE5fLDZhUKlWUmsLDTz3H0w/uJFOuUWyIfPaz
+      n8UhflQVOHdhkonzU0yOn8Hf1sF9B+7jsYcfZM/efTz+7PNMTMzwlZe+zEtfepLTJ8ZIZit8
+      +StfYur9ozz2xa/wwlNHADABr9dLIpEA4MChR/jyr/0K46dOUal89GYGnUqlxt69e3jwkacY
+      7O1Fq+UpZi6CO34p1Nuv/phE3cnjD+6+dM9hF9F0EISPDN3Um/ztd75FePgRdgQFXn31VZZS
+      eRYmP+DHrx3lK1/6AqoJsgiCzYFoaJRWF/jWd3/MF778FRrVKjZPgPv3D/GjH/1kXeVsOcA1
+      cLXtIDv+CsGuPVfc/+DYMXY99CixsP8mJUk88PARjhw5QsTvpqunjamJBZKzY7jCndRqdZr1
+      MonVHKbNywufeZHE7DhXr7XbqBdTnDl9ikS2ZZBGI0tsx4M8//zz3NcXIa98sm7e0+ZmYiHN
+      7NgE4c447bF2BKC9PcDF2RVWV1cBGJu8yOEHDyCtGaeiKEyfO02kd/Cq2sh2O4VcDk3TeOLw
+      Pv7w3/+II4daxp64cJSKs5fdg13UGgp2VDKlGmNLZbq8Ovl8nmq1RrFU4a2Xf8zww08TCzho
+      Ck6ef/55umM+3jp6lmefPEK9WmXfQJT3zswwevQ43btH+MnP3+LFF57FUOpEB/dQTy1gt9ux
+      2203WS5rpfONb3zjG+uKsQ3whYJ4XC4ikS4G+jtoi0Rwu92EIxEGh4cYPXGc7l330RENEW0L
+      43K5iETCuN1eIuEw8e4uvG43IuALhfF53EgCRKNtxPt2UV+dZbXh5NEHRgh7HZydmOehQw8Q
+      8ns4feI43bv20R4KEgmHaYvH8bpduDwBfF43w0M7sNnd5LOrjAwPoyoqnb39OGwiHR1xdFMk
+      Hm3D5XJdena8u4/V2VEazhgPjPQSDIVwuVwEYt0UlyZo2ELs6u+iK+Llg6klDj/0AIFwjFxi
+      FtET5+BIH+HL8sDt9hOOhAjGeqilptFtXtqiUXK5HPt3D7UyUXLQqOTI5/NIdjcHD+zl7PvH
+      2ffwYwSdAmMXJgmFQ1QaGr29XWRXU+TzebyBMC6HDTAwNZ1sPk+lobFr934a6Ytonk727+zE
+      JpmsZrLkixU6evroDDs5cXaCJ59+Gpt08+91wRoJvrsYPX2MhUSOB448Tjzs22x1LnHm+Lv0
+      7T1EyGPfbFXWheUAFtsaqw1gsa2xHMBiW7OpDjB7fpzaOsJPjZ7iJz99hdo1BjaTs3PUUThz
+      +tyG6LeVmZ6Z4Pz58euGGR8bQysnmFjMAXD6zIlPBjI1Xv7hDzh9fuqacubmZjlx5vQt6bsV
+      mZ6Z2Nw2wBvf+yEFn42V0QvEdg3T2Rll8v0zRHrDLH0wR9Nuwy/KnF+Y5j//7/8Zc2depdNt
+      Y7kq4/ULXJzNEJAKFMQ4ITVHqizz8Bcf4dxPXyE0OMLXvvjZzUrabeeP/uB3qZnt7Iy5qIk+
+      hHKadKlGNBZm/MwZHvrc1xiQ85zPNDi4Zyd/+Af/ked+7RnsFQO3z8by9HkSaoi///lh3lj2
+      4DYqzJ85ijPcSaPaINDTTvriHIND/cyeHyPQ3Ud+PsXf+Uf/kJvtAN7qfPM//rvN7QYtpLOI
+      gQAjXe1osg2Hw41aLRKOxxjoH6K3pwehWSfYt4P79w6hFVeZnVvA1znMM48fZG56jv59hyin
+      E5gOOy8+so+8JtHX1YvdbtDX07dZSbvtSHYH7ZE2ZFHD5gnQ39tPb28vXpeEzeHh4IMPMLJ7
+      gDffHiUesuF1+In0d+Bo1kgU6nTG2ugdHGbX8Ain33sXU5QY3rWHaMhOpQlD3RF8HidVWzsx
+      n4A91MHerk5CfT04NjvxG0RTN6xeIIvtjdUIttjWbNnJcHPjE7TvHubHf/7HLK5W+cKvvMjJ
+      Y++Rq+k4m1X2P/Eiumbw6KG9m63qlmVifILh3cP87Xf+ExeWK/zj3/4tfv+f/Daf+61/yvE3
+      foYqewhLNbwdQ3hsBo8/9thmq3zH2ZJTIZRymj/6P/8vsoKN0tIMaiFB8MAX8JUvsu+Jz5Cc
+      mSCZLpBLzRMb3IvPKW22yluO5Pwk//f/8ye4wjGGuiPMpauI+QUMyYF/1xEiRgZV9iNrVZLJ
+      BMViAdEZItYW3GzV7yhbsgrk8EX5+td/jS++8BQPHX4EwRtnb7eLsUSD3b2dfObFpzm4r4dM
+      Js1KrrrZ6m5J4n1DfO3rX+OxQ7v517//R8RCAUSPn/npcS4c+xl//J3X8XvcfP4LL7Jj9wH0
+      ep6FpfnNVvuOs+UbwYauYwoCkviRr5qmiSAI6LqOJFlv/1thu+fllncAC4vbyZasAllY3Cks
+      B7DY1lgOYLGt+dg4QIV3fzlFo1nkmWeeBEQuW7rJt//sj3F37Wawq43du0cu3V+deI8ZJUS8
+      Lc5A5/bqRrO4u/lYIzjLb/3Kb/Gbv///cuonf4JqbyfsEXF73PzqS1/l3/4f/xsPvfAV5i+O
+      oVVLTM+nefTQCItTo3Td9zjNcoMz0wk62pw0s2kUhxtbeZl9T73Es48c3LxUWlhcg09UgZ78
+      lZc498vXSK8sIcg2huJeSvgRgFjPDh49dB+6ruMJxzkw3EepWsPpdFzaLGn/g0/gkXQkUUTV
+      VA4evJ93jx7dhKRZWNyYa3aDmoaBAZx662d0HHyO7uC15gCa6LqJdMVCZJM3X/kRecPDlz7z
+      FCAiXrbfi4XFVsEaB7DY1nxiMpyqqthsGrMzeRqNLD6PG58vwMLKKpLNRlcsRF0Fr9uJHSg2
+      amDKLC3PsnNwN6h1ksUaEZ8DbC6UehW7YFBugtsOpujA1FWatRKeUIx6Q8EpGdicTtKpPLFY
+      kA/Gp3nsoQOMX5hCcvo5d/YUzz5xmPNTCwRdAqoqsGP//ZSmTjJeEdnV242s1a7Qc/fILuan
+      JyiVchRrArH2KNlCnpGBLs5PLfDEo4fRlQoXpi6QyZtIRpP+oT4WFlJ4JJVI7zDd7aFNKBKL
+      O8mVbQA1z+/+3h8BsHBxhkw+R6mqsXT+bQxDQmsYHJ+eoZArYGsWee3981TyOc6NnwcqXJxZ
+      5mc/fB2jWmKlUKRcqpBMrZIrVtHqFVLpHMV0Ap+9zmxG4+LULB+MnqVcLDJ76n2qRpUT48tE
+      wwEQoFSqISlZsuUK6WyJeGcX8ViYlUyBsbEx3I4ge3q9KA7PJ/TMA9VqiZ5YiEjvCIqiEAn5
+      aDYaxDu7WFmcI1soUqrZaIu46Wvzkq3U6OzqJpMrsDB/c/tyWtzdXKMKpFOraRhGk3Ihg9sT
+      RLK12gCNZpVypclAbxfpdBoMlZoqEA56SS0vEmmPs7y0SrjNi83hxWmXL83jKecz6LKbzliE
+      mYkxnL4ItUYDr13A4QmQWl4kGu+gUK6xs7uNo6dGGdw1gssuUs2nWchUODA0iCEY5CsqUa8T
+      QwJkN7nExSv0dHjdXDjzPt5IN0atQHtXN0uLSzjtNtKlOg/fvx+1VuDU6CQ7BgbJlmq4RYVM
+      RaMnFkQXHDgdEgF/4E6VhcUmYLUBLLY111gQ0+T94+PEfQpa+wHibhOnw8780hKRtW31JElC
+      aTZxOhzMXZylq3cArdnA4VjrLTJNEEQUpUEmm6E92o4sCuhIzM3PsaO/j0QiQSAYxON2oupC
+      a/NTEZqqiU00UHUTyeZAazZwuVyUy2UcdhuS3YGpt7paTdOgqRrYbCKCKGHoOiImqtmSt7yS
+      RDJVkrkK8bCHhWQOl6ER6O6lr7uThakLuNs6aQt4URQFp9NJs9kEwCHD+MQssmCSLVYZGOyh
+      UGnit5vkqxp7hndQymeZu7iEO+ymWjEIeyQapozbLNJw7WBHp/cOFaXFp+FKB1Dz/JN/8R/4
+      3f/1H5BKpPHpdU7PHafNKRIJODAEmUImQzm3SC5noz0WYPdTj5FIJEhOj2Pr6mVyIsHwQAxR
+      q2FDYz7fBOz4l1N4ZNCREM0C759W8HkkMukcarOKzSXRKEvgAFEAQVOpNlTceom86WTPg0+Q
+      uzhDtV5EL5fx7zpAdXESTbCB3Ylf1iiUShQqMpGoA5vNi2w0sHn8hL12VhIp7h85RL4uYhaX
+      mZ6dRVd1sulVjEyOokckR5CVmSmCYR8uj58jh+7HaFZZbUoc2eHhgtGGrF9EFu0IssjczBQ+
+      f4C6AVJDQ0JFENyIeoO3332H8E43Ozp3bU7JWtwU16gCqaTmlmig0zCdKI06fgc0dImgR2Z1
+      NYcsuunuDCO3tVHLZqFZJZEu4PL4yRQK9HdEaKoquVyZUCyGx2GjUSmhIuO0QzqZJ9rZiWBo
+      2GwyCJBaWsDpi6BjEvb7MAG0CovJIsN79lLKprHZZfRGiaWcRl9HGKNZJ1c3ENUyhmBHV5rY
+      fG5k2YlSXMUVihNyyyxnirT5PITjcfLpNKrawBRdOGxgItAW9DA6NonD10bIZ0cAIj6ZV385
+      yvBgF4lMiZ07urg4l8BGDcEZYf/unSxcnCSZLhFtb0PRTKrpZXzxPoa6AyTyOm6Xm4DvXtlH
+      4d7DagNYbGuu2QZIrJRpqiVi7XEcTgcgYJomhmlSr9Ww22zYHA4MXUOSbJiGDqKI0lBw2G2Y
+      aKTTVeLuKtNKO4OR1r7tgtCSk5pfINTbBTrIGJiSnUatgtfjoamq2GQZUxAQYK1u7kA3TARM
+      BFFCaTRwOZ3Mz8/T29vLqdOnuf/gQQxDx0ACQ8VAwG53kE4skik2oFkiGAyymG/S2x6gs7OT
+      VCpJNNqO0mzicjpZHD9ORohhltP4IhFssojd7qEz3nbHCsXiznHNNsDE2Bii0yCdWEXNTRPe
+      dYhzc3kG40EkVaFWzVEt1egM+wgcfJLEB8eQkNA0AU1SCQa8pFIq8X0+FhcmOPXuKjv72zDq
+      ZQzJgV43mEwtYxedoDXw+EMYegOjqaNLNtBqCIKMy1RYKin4Qu0klhfpjngwVKhqGo5AGw50
+      OtrbKFVqvP7aK/jDUQRBQm1WaCoasY5eogEHSDK6qpErFNAbJrOzGXTBxtzUOAtzC2imwAP3
+      DfDOO+8i9j7K7kCepVwId22KPBHLAe5RrtkGyGbqqFqVSjGL0+lkdTWPM9KJDQ2fy4HNJlPL
+      rXB2dIqHv/hVCjOjOFweinWNqN+BhkypUGTvQDvvjS0SjYTIFQoM9nYjm01m5tNE2/2ohkzA
+      6wITNK2JLLfq39l0AtkdYqAjwJmxWfx+H5VqlbaAh6aqUaw2CfrcVOoq+/YMkc1kQIB6pYyK
+      jM/rQgAwIbk8jyb78No0BIcfn9tBo5zHFeqgVkhiIFNp6uwb3gm1DItliXxqhT37d5NfTbCY
+      KLJjsMsaE7gHubU2gGlSqdXwejwbqJKFxZ3jGivCNGZn5smtzLKcKqB+4v8qlYoCgnBD489c
+      frqgWiJTUqnVamSymevGq9VqVCpXP4IzmWwd4pa9lgxdoVL7uNY1MplP7kWtljKUPhb047rp
+      zRpTswsUc2mmLy5eV+8rnli7+b2vL6VVrXG56pfnQSG3yvjkLKsrC1xcSjI3O0liNcfE2Dmq
+      jU+WksWN+VgboMR/+OYr/L3/8gucPz/FrkiVucYAI1QYOztFT9RLodwg2uFHMjpQ6vOUVRl7
+      s4Q90EYgEmRudBzDJtNsQmdvlEpZYfrCOWTRjs1t4Gg7xMqFN/H4w0zOLuCmiSp7iPrtLKXL
+      7OgIcn4+iVEu0TWwC7QquuSkUUoTCIWZHpvE199HPN7B+XOncbncyDaZKl5iAZlSNktvX4wL
+      k0VksYkvFkapKjx4sJNzJyZQHSa7O2MU1AqSIaIWs2ScIRyailc2cPjbMNUSM9MLRKJBRKCn
+      uwdTr3NhfAF7IAzKKm+fWEQyG5QVg1jIBpKTcHuUudFxBNmGbHNQk5rs6dvBqaPH6d6zF62h
+      IChlTKefoFsik6vj88oouoTX4SCXWcah5smFH8KWPc+Djz5PIrlMKZfDHYoxPNjF+NQCouFB
+      bZaItwfILo8ykXHgb6/icVqr8dbLlQ4ge3jm8UOAyI7OCIbdhw+JTK5AwOci1BYn1CZgUkKp
+      C8g2OxF/gPJqDV3XaCoqNqcTfyhIXQXRMLDZbJiGnUggQLZWIuQQ6Yh3gNOP12mnlE3iD0WQ
+      RIO+Lg+5Qga3043X50AQBERJAkmks6ef/PIsgXAQydkaXR3cNUJhdQVdFJE0nZVUgV29HSRW
+      EohyiJ09UVbVOvlCAejDZhdxOgQuLifo3jVASDKZqxTx2m34A358rlb7Q226qdSreIUGKTOI
+      rtZJr6aJhMIUGyoYTco1lfawi4jPSSTiQ9AaNNbSHwxGaQu6WdUalNIpAuEgugn5QoGY34kv
+      0kYlnwDBRJQkbEgIgkBX7yDUk6iahj/sI5WvIggC7Z09YML4mVOYohtNV9EEmVOnT7Nr917i
+      Sp5yLkEgEMS9vkMStz33/DhAKZ+l1NDo7oitO242nSYYjfKJ7aK0GuWmHZ/75rdW/bge5XIZ
+      n2/rHHK3XbnnHcDC4npY26JYbGssB7DY1lgOYLGtsRzAYltzhQMYhsHVWsTNapH6NY4m/ThG
+      s0r5ssDVcgnNWH87u1gqXvN/2dQyi8nWYJVhGFd83yymaaCq6ifirVfO1dDqZarNK/Var9yP
+      5+PVZKPVKVabn0r+NTFVZmcXME2DQrGECZiGTiabvxREVVuDbpeHuRYfhsU0yWQyrbCXXV+c
+      3dy111c4wOljx1EAQ1dJr43g6mqThfH3SVagWi5QrjWuKFRDb7KaaZ1Da+gqmYVxJpOt0ct3
+      Xn+FiZmLnB+bXAur0lR1irkMNeUj49N1HdM00DSNM2dOoesG50fPkl6TC9CsV8kWyhiGwckz
+      o3RGWzs2vP7mmwC8+ebrAKymkuiGiWEYFPNZVE0ju1Z45UKW2tqIqZK6wF/88A1e+8kPWC4o
+      GIZBQ1HIZDKASbnUKthiPkO9qYFpUigU+LDPTFeblMqVtXRrpNNr+aU1ScycYT7XMsw3X3/z
+      Cj2zqymaunFFHpqGfsmQGtUyxXKNZm6escUMuUIZ4FKeVZKTzOeamLpGMTHD6Hwrj469d7zl
+      1Er9UpxGrUpT1dGaddLZwqUyymbz1MrFVl6YJqnU6iUj/uD9YwTinYyePsny4hxv/PJ9fvHz
+      n5FYnOLY2Ukmz5/iL777NwBXhLka89Pj/Mmf/1XLFt58lWRymTffOXnFtU3NM5UoXTX+neCK
+      I5ISS0u093TzvW/9OVSzKN44777+FmajgDsc5ezoLMvTF/D7ZN557yTFhsHk6BkcosJSTuPM
+      0V8img0MXw+dISezi4sMdrWTzFfJzF3g3MwCYi3PTLrG+LmzlNIJ/GEPf/aXPyVIhawu88Gp
+      94l19fPByfegmkEJDBByqPzs5TfQKkmyDZnJsQ/o7BnA63Hx9i9+RqlSJ5EpYpTT1E0bZ86O
+      kpi7gC7YePXV16gmV5A8Nsbm80xfGGXnzh3olTSLZRshuYFNUPjOK8fp7upg9uIUKxenqGsG
+      1fQKs1mFyfPnyCcuUjNEBMmBx+VgcX6W5MXzpJp+3vr597GrBTJShJNvvQFaBVt0F1GvzNG3
+      f0G+VGEhkcFplMnWTc6dOUs2m6Snu5c33vgF89OTIEnY7DK/fPc0+eVpvKEgpyZWWJmfJCQ1
+      Ob9SYvzcWXraPVRsUU69/TIyGnVblN6ol6XFJaL2Mt99d5bl+UnabDqnLiaxiQLH3n0HUauw
+      WpV4+7UfU0wskTEcTI2PkksuYXM6OX9hjr6eDsanL7Jn1yCxjk4Wpy8Q7uynXqvx8OFHmZ0Y
+      44GHjpBNJxgcuDJMW8jP1NhZpmbmqCg6beEgwXCUUi7LwOAA8wuLPPTQERbmJ0GQLl3vf+Bh
+      Rk+for+vd1Mc4KptgN7BXQwNdNIopgn27GawrxuluMpichXZZscTjrO6Mk8sFiexvEgiU8Xr
+      buIL9jA0+NHZvGpTI9Y9CFoDJCfPPPcMal1h/8H9xH0ehvb18/2/eYdHDg4wUdAZ7u2kv7+f
+      WCRAz4c6NA3Q6wSj/Ry4b5hKxaCvt4/42i9A9+AITz75JPGIj4oqsndkCLdNxO72s2f3bgYG
+      BxnsjpFNJUmuprDZXeiXpXXv4WfoDdk59NhTdMfCLb2R2bdnD2a1QGo1iez0cPDQESq5DMsr
+      rXlIkxMXwCZTLpTp7t/JyM5elGqOQPtOdvZ/VJjx7kGefPJJuuMRChWV+/aO4P3YcO3Dhx8m
+      m14hMTfDxcUkumzD0HSGRvYSbQuRyRQv5ZkCgIY30M7Izv5PlN3w7n20t4VZXc2x/+AB+rqj
+      +INR9h24j0I6SWffIINdHewY2UPA5yK1mmJpcRl/oDW6Lqzt4Hf0zdfo2n2IkYEuTMMAU22t
+      s7iMy8MAaKpGs9lE03Q+jt6q+2AawhXXIGKanwx/p/jEIXm+gB8RCPgDyIFOaokxVksKO/Y/
+      jKORRbZ7kASNQ48/Qz61RG93J03NoK29F62WZGm1RHdvPz6XjM8Gp0fHcftCdLRH8QX8xOJt
+      nHj3Xeyhdgb7dtJUyty/f5hSxaAz3kY6sYTg8OF1O1s6uHx4XB5K6YtMzOc5fPg+JAFCoY82
+      rfrwerAnxtETZ4l399EWCuAPtKYvB/x+2geGaOZXsXt89HbGW2kNx4mFWpP5RLsHn6s1stvV
+      FuDs2ATdu/bSKOZwe/3YBY1ipUZ7Rw8Bn5tqKY+iC3R29RDwtXQVnW008zMk8jV6+gbw2MUr
+      9Bse7OGdoydoi3fTFfHxwYVJHJ4goqFQrSl07TxAyK4gyHa6enqxO1s67RzacSnPemNtyK4g
+      ejnJXCJPV08fAY+9lc6A/1I6dg7t5Nz776MYNpyiwvjEPA8ePoxNEgj4/bh8AewiDPZ0Uawq
+      hEIRwkE/ueV5vLEe0isLFPJ5FF0k4pU5ffY8Bx8+wvLMGIViBWQn1VLuUphw0Ec03klfXx/t
+      ba30LsxOkMkXUAyR/nY/7586y869D9Dht126VlKTmOGdtAddt8O+b4g1EmxxBabWYHxmhT3D
+      g3fkeWNjY+zZs+eOPOtqWA5gsa2xxgEstjVXTGcsl8ufSoiiKB9tiHWLGIaBKG6cX26kPEvW
+      vSfrCge4lem5GzW1V9M0ZPnmpxnfSXmWrHtPllUFstjWWA5gsa2xHMBiW2M5gMW2xnIAi22N
+      5QAW2xrLASy2NTfdsaqrCqlkAl1yoSgNgm47dU2gpyt+O/WzsLit3LQDSDYHmlKlqJvEXTJF
+      3cBu6K2FLkZrMctGsJGyNlqeJevek3XTDqA2qmD30O7wUFVVQjYZRbYjiiKiKG7JEb+NlmfJ
+      uvdk3bREm9NDb6+1C7TFvYXVCLbY1lgOYLGtsRzAYltjOYDFtsZyAItti16p3HwvkIXFvYDR
+      aFD81l9hlivoxYLlABb3Nka9jjI5hTI+jjI9DYBZbxD49a/jum+/5QAW9xZ6pYJyYQLlwgWa
+      M7MINhuOoV049+/H/9KvItrtn24gzMJiK6IXiyjjF2iMj6POzyO43DhHhnE//BDB/+zXEW4w
+      emw5gMVdhZbNooyP0xi/gLa0hOj34xgZwfvUU9j6+xDWuXOE5QAWWwfTxKjX0QsF9EIRvVjA
+      KBTRslmqr7+B3NmB3NaGY/dufJ99EVt3N4Ig3NIjb346dLNOMp0GHNSb1nRoixtgmujpNHJH
+      B6aqoRevNOqWkbfuGZUKrG3QLrrciMEAUjDY+kTC2AcGEMNhfM88jeja2D1E16Mc29cAAB1J
+      SURBVDEd2o7aaGLIIgFJtKZDb1NZZr2OUa2iVyoYlQpGpbr2XcGoVjHXPkaxSHN6BvuuXYhO
+      B2IgiBQMIAZaH3nHDuxrhi56vTfUyzU4gCGKGBuQzk81HbpRLtAwRSJuB1XFmg59L8gyTROj
+      VELP59HzedTlFWrHj+PYufMjo643PooggOh0IXo9iF7vpY/N70Ps6ED0epG8XkSvB8HppD45
+      hWtk+JarKbeSxhvJummJTn+EEX8EgOiGqGFx2zBNjFoNPZ9Hy+UvGfiHH6O8VuUQBESfDzkU
+      QgqFWsY8OIjniccvGbfgdH5qA7bv2rkhxn87sRrBdxmmrrcMOZtDy+VQL16kfvYcts5O9FIR
+      1o5eEt0epHDLsKVQCHt/P9L99yOFW4Z+LcN0bvAv8FZn+6T0LsDUNPRcy7D1bA597VvLZTE+
+      3LhYlJBCQeRwGCkSwdbTA3YHvueeQQwE1t0NuN2xHOAOYZpmq0svnW71Y09OIbdF0LNZjEoV
+      BECSkcMhpA+Nu7MT5/59SOEwos93zbe2pmlI2+it/WloagpLhUXm8rP84Ny36Q720tAalgNs
+      FKZpYhSLaOkMWjqNnk6jrX1MpQkCSIEgUrQN0eVCjsXwPvUkUiSM5PHAFq8r3y2Ypkm2mmY+
+      P8difp6F/Bz5eh67ZKc72EtvqI/nhl7kcN9jxHxxywFuFjWZpJlIoPt8aOnMxwy8dXSdFAgg
+      RaPI0Si23h5cDz6AFI0iXuXshI3u7dqONNQGi4WWkS/k51kpLqEbGhFPlN5QPwORHTy18zmC
+      7hACH71grLlAV8E0TYxyee3tnblk3NpqGlNpoOcLmKqK+5EjLQPv7sZ1//2tN7rTudnqbzlM
+      02S1kqQz2H3jsJiYpolu6Bimjm7o6KaBYejopo6qq5xYOErUG1sz+HlKjQIO2UlPsI/eUD/P
+      7nqBrkA3smS74fMu5952gMuPPzNN9Erlije3ls60DLxRB2h1CX74Bu/sxHnwAHI0iuh0YhoG
+      erOJfA8bu6qrTGcmGYntoak3aah1GlqDhtZA+fBabax911G0xmX36jTUBopWp6EpNNQ6s9lp
+      dkVHkEXphs8WBRFRkJBEae1bRBIkRFFCQODcymleHPkCQ9ERnh/6LAFXcEPSfE85gKEo6Ktp
+      1NUUemqV2okT6Lk8UqiVWaLXe8nA5XgHzvvuaxn4TQyvC6IId3GVRTd0So0ihXqeQj1PsV5o
+      XTcKFOt5yo0SlWaFxfw8w7E9OCQHTpsTp+zCaXPikJ0f/S078Tv9OOUYDpsT58f+57C1XhJT
+      qxMMtY9suYGwy9mQUyLL5fIdOSKp1ZNSQE2toq+uoqVSaKuraNkcGAaCw47c3t76xNoBARx2
+      3AcO3HbdNkOWaZokSst8sHKW7lAvxXqewpphf3itGioAkiDhdwYIukIEXEGCrhBBV5CAs/Xt
+      c/oREEiXV2n3xzYiiVsuv64ma8s5QG10FKGpgmm2jDu1iraawqjVQRCQgkHkWPsVhi5FItfs
+      /74bCuFymppCsVGktPYpNgofXddb39qaUYOAKIikygme2vkcAedlhr32bZPsG6LXp+FukHVH
+      f9ONev3SwM6lgZ5cDi2bbXUV0prvLQUDuB96CLm9HcfuEeT2dkS3e93P03QVVf9kxhmmQVNT
+      LtVlP6zHKpf/fdm1ojaYz8+Rr2XZFR1GEEQEQUCk9S0ILUMUENb+FhEFAWHt/+LaPWHNYEuN
+      IsvFJeL+DkqNIrVm9ZJuNslOwBnE7wzgdwYIuAL0hvpb12v3bR9r6Fk9Sp+em841Q2syt5Si
+      LehmNV/5xHTo1eRFgqq8ZthZtMsM3Gy23liiy4kUjrT6vsNhHMNDlwZ9PuwqzFdy2G12PI7W
+      DEHd0FvGWMve0FiVjzXS5vNzNDWFuL/jirQICDhkBw6b66r1V6fsIugK4fR1rNV/XVSVMqVG
+      iV3RIYy1XgvTNDBMc60Xw2hV0UzjUq+GsXbP5LJr0yBfzxNwBnl08An8zgBum2fLz5m5V1lX
+      FSiRSGIaOjbdoCSL2HWdrq5uyuUy3/j5PybkjrR6Xgyz9S2KCLK0rkGepcIikijR4e8EWr0D
+      rQbYlcbqkB045LXGmXTZ9WUNt0I9j27o9IcH158zV+FuOPfWkrU+WTftAIbWZH5xGb/PS7mh
+      4nfIKKZAR3uUcrmMy+lAtq2vvnk1UqUkdtlOyB2+ZVlwd9RDLVmbJ+umJYqynYGBAQAiV/n/
+      Rhg/QMTdZtVnLe4Y1tRBi22N5QAW2xrLASy2NZYDWGxrrmhtlj9cdbROarXaho0EW1jcSa5w
+      gK1gxBs9ILSR8ixZ956sLVcFkqQbT53dLHmWrHtP1oZ1uBdyGVRTAq2OwxOkWi4SDQdJZXK0
+      xTtxSNf24KvGjYRYXc3Q1tGF/TpxP069UiZXruFzyTQ0EYdZRw52ItSzaJIfv+fmF0xcS1Yx
+      NY8/HMfr/uRKr/XKqmSW8YWiuJ03P45iagorqQw+r49CpUZ70ENNA0Op0NBFujtufjbntWSh
+      1jElB5FQ4JZlmUoVweEhHFhfDWM1uYLD7aOczxCMtFMsFvH5vFTqCp2x9W3OczVZwaB/434B
+      3C4n1VoNVTcp5jNouo5kdyLqdVT1+oPNV4sr2x0opSzVG8T9OE63m3qlQqnWQKlX8Nh0Sg2d
+      bHqFXEm5dVmKSSFfQNPXt0PZ1WXVSSTy1C/ffOpmkOzIos5yKkMAlbrNhVKvEImEPtwV5ZZl
+      5XM5crnchsgqFAukUql1KgZOh51ScgF7tId8rgDNKql8Bb25zvy6hixdcm6cA8zPzyNLMqpS
+      R7Q5aFSrrC7Pka4YSOL1jfhqcXPZLJLbg6muz9CSS/MYggyGgW4KVOpN6qUcqiGgqvVbltWo
+      FggEQus22qvLUggEnKiqemMBl6HX8iynK/jcdlLVJnKzRqlcI5sp0tW5vrn815Il22zY7Tf/
+      C3c9WZFIBL/fvy5ZAHPzcziDIQpLF9GbdfIKuCQDRVuvl19dlqFUt956AAuLO8mWawRbWNxJ
+      LAew2NZYDrDtMVleXiGRSFw31PjkLG8fPXWHdLpzWPOOtz0CSzMfIAW6OH30Xdp7Bjhx6gPu
+      29NH58Ae+rvaOTN6gW99/6fsGd7BA/ftxuPe2EMqNhPrF8CCXX2ddO0YwkSkUa3Q09uLK9BO
+      f1c7ALIksW9kF7/x9S/dU8YPW3BXCAuLO4n1C2CxrdkQB7DbN2Y5pIXFnWZDqkAWFncrVhXI
+      YltjOYDFtsZyAIttzW1xgNZ2gBYWW58rHOD48eOYwMkTJ29BpMLffvf7FMp1QGF09MItKfgh
+      8wsLV73/+s9+zNH33uXE2fF1yfswjSdO3kpa715OH3+DDy7MAfDdP/kzKnDDOfuNco5C7fpT
+      t8+dPIkCZOfOMZet8drPfspbb71JrtLa/Hi9+X4jnc6dPs7Ro0f56c9f53qTpMfeOUrhKvev
+      mAox3BPh5ZdfpnvnfYydO0m5puAOdeChRiq5Qnz3I0wcf5lw9x6a+SVkfztHHjyAWs3wylun
+      AIkHD3aSKSi0jj00qZSrnHz3bRREDNFNyKlRVgx6O6KcvTAHksSBriDjmRr51ArxkIvQwENk
+      Zk+javDoc59BL6d58823eOb5F5k9fwJNNxl56Gm6wm7qDYVwhxtFUxk9N8q++/Zx4sRJDMPg
+      4Qf3cfr8PPffN8LE+bMkV1bY/cgLtHtl5mYmsDvszMwt0R3xMnoxiWRzEvEI1Boay4kUPlln
+      3+MvcP7kCQxB4oXnn75n6oyKbqORT9As2ag0HWhAKp3GbFaZX0nhDsbJL01gak1KYhBTU3n2
+      QBcFh4egS+f0mfMMdXpYKJnMza8wONDH8I4+yqUSJqDWytScGqVSlSMPPkLY2+oqv1a+R4Mu
+      9u27j5MnT2BDo66JDO87SDqVJrk0Q02BhiHSFbCTrao0NXjq8cOUK1X8wQiFch0lO8e80kYl
+      cYGRDi+vnktwcO9OJsfGKa9kiB/azStvnwZRZKjNx1y1cWV5Bjp2oDQa7NvRwfT0FEpTo1Qo
+      kMnlcDgElhfTyJ4QDx/cTTAUpFYooBiQmJrgwBMvsC9uR/N1MDgwRMj30VFCqinz6KOPIesN
+      CtUGRw4fZnUxyRMvPEvcLpOr1th76BE6ujp5/NEHKCUvMjWbQzDqpAt1fKEoO3bupKfDgc3Z
+      yXMvPMbc+BQAHl+A9kiISrVMuVwBoFgs4aHOO0dP0jG4AzDJ5bI4hAaL6VYYjzdAd3c3Xo+T
+      2ZVVnn/mKewolBWdI488SlcszsP7B1icHmOlrKGWilTWtzZny+OzwbHRJQ7s7QegXCmTyWaQ
+      ZQeJ5DJ2t4+nDu8n3DVEu9+NplSpqSYIEtVqiXMzKXb1d+KWDUqV1hbvImAChmkiiU6+8rVf
+      JTV5nNGLGeA6+V5p7UhSKhUJhUI0lRrVmkK5XKGmmjzy6KM4ZZ3VcoNHjhzGIay97yUbXZ2d
+      SM06tUaNqqJRLBXRlCq9wwcJGxniex9j99Agmbkxcg2Ter5Irqxw8JFHPvlC6+ntBWB41xAO
+      p5OOjjiNWg3NlAh4ncRiayuOhNYaUFWHrpF9jL37GheyBh1emWDIuyZNxO/3XloN5Pf7afN7
+      OHrsGB0DPbz72htkDYGI149dbP0f0Y4/3M3Qjgi+cIyIr/XmMJUKi8kmGBlef+0oO/YNt+7r
+      CnMLS/j8ITwOgWPHjiE5POw9dJiZmSXiXhtgUqu11rh6na0fvVhHJ6FQiI5YO0N93fzizbcx
+      Zc8VuspOL7H+PXT5ZKKd3bjuoamDfr+fPftHKFVVQgE/8tq9er2BpmkE/IFWXshO/B77pfzw
+      2FsmM9wVoS57MZsKdqcLpd5abbdv3w7e/PkvOLPQYDBs8Mu33qGsSrSFPMC18z3ic/PesWOo
+      pg3DNLHJIvV6Hb/ff0WZ9LaHePe9o+TKref53Q4mp6bRbS58wTZWLpwiW6ghO71EAh58nbtY
+      +eAd5lMZ4gP7iDgg1ttN0N9K8z07ELY4O05dDDDU37nZqlhsIImFWeaWEvij3ezd1XfL8u5Z
+      B7CwuBnulTadhcWn4uaPSLrBCR23eoLHRpwAstk6bHb89ci40TaYt3oghWmat7Sb252Kf90q
+      UKVUwObyYZMEdF2/rsC7qfDv1fg3I+NmjfpW13jcqgPdqfjXDbG4OI/dE2FHfzemaV53e7rN
+      TvBW0GGz42+UjO3EDV43Ipj6ndHEwmITuO6rYnj3XgTBaiffLYzOrKBqOvcP92y2KncN13WA
+      jTqW0uL2YpgmPz92gX/5Z6/wwHC35QDrwKos3sWYpslbZ2b40x8d44GRbn7wr/4b3A6rSNeD
+      lVt3IaYJx8fm+f9+dIyR3nb+zW//KiG/G2g1gm+GdHIFQ3K0NoiVBEp1gWjIQygUup2qbzks
+      B7iLSObKXFzJ8Zc/P0V3NMC/+PufJxr03jjiVTEplSu4nTb0ZgU0idXVCpopEg540XX9pp3p
+      ahiGcVfEtxxgC6NqOjPLWS7Mp7mwsMrrJ6fpiQX557/1Ih2R9W83fjk2uwOnLmITTezeKMGQ
+      hNasI9lsSJKEJEl3dZfwzca/6blAuq5b4wC3Of5fvHIaBFhJl5hP5hFFkcHOMCN9UYZ7ozjt
+      Mh6nHb/HeU0ZGzUOYA2EWdxRFlIFvvXaOb7y5B5+7Zn99MaCSFYv3G3nug6QWlmirgv093Td
+      KX22Jalchd/75tv8u9/5Ej2x7dUI3Wyu6wBupw27LYhhGBiGwfVqS5vd6NkKOnya+Plynd/9
+      T2/xj379UWIhz23PA2uaxJVcNzd00UHI1zonypoLtPHxyzWFf/mtd/mHLx1hsDOyJfJgu3Hd
+      SmYwGLxTemw76orK//7Nd/ivP3s/Q92RzVZn22K1sjaBpqbze3/1Hl99cjf7Bto3W51tjeUA
+      G4hu3LhHWdMN/s133+eFBwc5NNRxB7SyuB73TGUxV26QLlYZ3oTqhKoZHJ9M8Ic/PM3je7ro
+      iwVoD7ppD7hpD7pwO1qn0xuGyR/98DQPDXfw2N7uO67nlZgkkylskoBod1CvNQn4PXg8nk3W
+      685yTwyEmcAf/OAUp2dWGYj7CXlddITdxEOeSx+PQ6ZQaxLxbcwgkmmaTCzlefv8MvOrJe7f
+      ESXocdDb7idXbrBaqLFarJEu1Kk3NUBgOVvhyX1d/MZze275+beahnRiiVxNxetyYDTy5BsO
+      nJJOvKsXj8tOuVzG6/200yw2f3Xczca/638BTNPk2+9MEfI5+cP/9mm8bgf5ikIyXyWZr3Ji
+      KkUyX2U5WyVTqvPQUOwjxwi6iYXceF32tX3srk+p1qRcb/LO2Aqj8xl2dgR57mAPA7EAgiBc
+      1/hM0+SNc0scGIxueB58KgSBaqWCWwbBEaE7YKPRqKIoCn6vy5oK8XG24i+AaZr89S+nME2T
+      X39iCF3Xrymj0dRYyVUJeBwk81VShRqpfI1UoUaloaIbJiu5Cnt7IximiWGY6IZ56VrVDaYT
+      RQ7tbOfp/d3s7Y0giVeukd7sQt8oGXB3T4XQsjlyf/pnBL7yJRw7dlw37F3rAKZp8q23p7Db
+      JF46MnjDN/CNqDRU3p9McmhnDFEUkEQBURQQhda1YcL5hSz7+iKI19gcwHKAjdNjXdVRXac5
+      NU397FmUCxcQ3W5MUUSUZbRsFsfgIM6DB3Ds3o3ocFwR9650ANM0+ebbU/hddn7lof5N0WEr
+      xt8oGbC1HcDUdSq/eB1BkqifPYdRyGPftQvXgQM4RoYRbLZL8U3DoDkzS+PsWRpj4wh2O877
+      9iPY7bgPH76+A8xOXyDS0UfA49oyDmCYJt98e5o2n4PP3t+7KTps1fgbJQO2ngOYmoZyYWLt
+      LT+BurhA4Ktfxf3II8htn+z5u9bz9XKZxpmz5P7kT5Hb26/vAB+cPY3bH2agr2dL7AtkmvDN
+      d2boDnt4ak98U3TYyvFvRsbdsi+QsrKCJNuonz1L4+w5jEoFx/BQqyqzaxdI0nXt8UbP/9Ds
+      r6thb18vguxCFMVNnwu0nKvy8tlldsb9PLn76gNIm/0G3uz4GyXjTmCqKoLNhmkY6JkMajKF
+      lkqiJVOoS8s0zp7F9cD9uA4/TPjv/V2k0MZOy/nQea6bU4Hg5s9RMQyTM/M5fnRqkY6Q65rG
+      b7F1MXUdLZNBS64Z+MIilTffwD64A0GWkCNtyPEYcjyO+9FHkGMxlKUlXMPDt7Q94s2wZRvB
+      umFyej7Hsak0w50BHhuK4rBJ1+yBuR063G3xN0oG3FoVSJmeJvNv/xBbRwemooAkIre1Icfj
+      LUOPtqMlErgffQThGja1bVeEabrBqfk8Jy9m2dMV4Def2YXDdm3Hs9g6GPU6pb/5IcrUJO7H
+      HyPw+c8hXmM02bHz+v3zd4ot4wBz2RrL+QYTiRL7ugP85lM7scnWXL3bRaVUYCmZximBIGhk
+      a3a62320t69/dqppGFTffJPKa6/j+9xnCfz619B1HfEuaItsuoamCRPJEj88s8Jg1MPffXIQ
+      WbIM/3Zjt8nohonsdmMYKmGXQS6XRTUgHo3c9LYoyvkxSt/9Lu7776ftn/zPYLOh6/pdszpv
+      Ux0gU1F4bTxNxGPjv3tmEI/TvpnqbCtq9QZtbW24ZBBkF3abiKrUkJ3+G26LYigK9RMnqR09
+      huj10P47/wPSxxZPbXZ7aEu3ARTN4N2ZHNmKwnO7o7R5Hbe8FtZifQTDbZ+45/jYNIFPYJo0
+      JiYoff8HNEbPE/tn/wuO4aHbpOGd4Y46gGmajCUrnFsqcagvwNNDbdzmXi6LDcBQFGrvvEv1
+      rbew9fUR+o2/gxQOI7pcm63aNamrNXzyjTcPu/62KIllnN4gAd+tL5I4OldgKd+gJ+Tgaw90
+      WPX8uwBtdZXyKz9HmZzE8+ijRP+n/3FLG71pmiwVFzm1eJxvn/kmh3oO0x8eJObvIO7rIObr
+      wG13XxHnuuMAk+PnCcd7Lu0V+WmnQqxWVH4xleehHh872q6egdYRSVtrKsTyX/4ltsUlfJ99
+      Eef+/esekLpTdfhas8Zo4ixnV06xVFigK9DDga4HEEyBrmA3mWqaVDlBspwgVUpSV2sIgshK
+      aYnHBp68vgMkVxbRsNPdGfvUA2GJksLJxRLPD4VxXqc/fysMAt3t8TdKBkD23AeE9+1FWIdD
+      VptVUqUE8/mLvD71cx7ofuiqjqMbOmeWT/GZkc/RHegl5o/jsl35Zr5aOhpqnWQ5yUpxiZ+N
+      /wiH7EASRfbGD3Cg6wF6gr2Xnne9fNANjZ9P/JSYr+P2jgQnSgpnVyo8szOE4wZ9+luh8O/2
+      +BslA649ElxRyszlZnlr5hfEfB2kykmy1QymaeC2e4j5Ooh621kpLvFAz8NXHbnXDI2zy6fo
+      8HeSKqdIlRM01DqiINLmjdLujbNSXKYz0MVqJUWmmsYwdBw2J3FfB+2+OMnSCl/a91Uink82
+      5teTD7etEZwoKZxPVXl2Vwi7Vd+/65hcvUBttXqp+pCvZTFNE4/DS9TTTrlR5vHBp3lyx7NE
+      PG2IHztK60YG+ED3Q5+4pxs62WqapcIiE6vj9IQe5bHBJ2nztCOJt2c2wG35BVgpNZnK1Hi0
+      z4/tJo1/K7z97vb4GyUD4G9Ofhevz0vc30nc10HIHf6Ekd9OPe7acYCVUpOL+QaP9QeQRauP
+      c6tSKuQoVBvYTO2qJ8Q8O/SZW1oPcLewoQ6wUm6yWGpypMf3iQXjFlsLSRQQBAlDwDoh5lYx
+      Tfggo6AZcOj/b+/cfho3ojD+c2wSB8eJncuypXShbJeCqkrty/7/z6s+VayqCm21N8AkwcSX
+      +DK+pA9UKpcQZ0lElsXfYzLfXI7m2DPj78zZ1MrJ/wjgOC65tEZN4UlniFmKA0gS1GSJXaNW
+      Tv5Hgs0ftqf8uljapceImbuaoXXCPx8+zVXRnlmlpZa6/RKPCzPeABmn1hmZXCo0S3y7mOEA
+      Mr/+9jtRFD1cb0o8GDzPm/n/U1HnFu4BVPXyMtkijcqiwcvLCH5edR9Wzf+SOoqOOIscZFn9
+      WDV/7i8bRRWuesBfQx9WzV9WHcvAoqK+h+IvTaOw6gF/DX1YNX9ZdVxiwoVtM5lk2BcjYIIQ
+      CXEwZhzGheUlCYRIgAlhON8yeuw5xEmGbdsgSQghmOQZg6F9b36WxIxc/07OQsegfeuYcOwT
+      ZhWMlonre2z2TD5bQ/b3firkj+whw5GPlMXUtCae43Bw8DNv3vzB69e3tSI3EfguHz9baFqV
+      OJEwlYC0s4fz8YitH3dZLwixzJOIE+sEbwyVScrGZg/Xj8gin4lcY3fnxUz+TRvojSapbxPX
+      dHIRs/+q+OaD6zZoIOcTRJZRyUK0569or88+WbtlA13FDQQqLom6w4uN+8Vy5ElMksT8eTjg
+      WUtlIEHgB3SNBlZ/wMvdnSnlg1vl63KOHaTsv9yZ2s5VZFnK6dEh9e4W7ofPxIlAySKqzemC
+      t3n4mgLn4xjjl4OpnIUeF1EYYuoaxsb3CJGiayppIjDM9lx8EUe0O11qdY08TTDMFqOzY7xQ
+      4IeikJ+lCbphIkkKVUWi0zbIJ4IgSOj3B4V8iQmhkNEbVbq6itIwWZMvDZnl+VxjuGqD0HPI
+      6wbrMtT/ywpThOs2EIRhRK/bRsg6ZsHkh9s2iKOItqFh9S9w3Puv43MR8Pe7U3RtDccPUeQK
+      ruNw9Ndbquu3rzq5q7zv+3iOO1ebbw8P0Vst3NEIWVYQ4Ri5WsdxRvfmByJFnrEsnFsMNw2f
+      3r+j3uqShj5mp8NweE51TcELE3a3i1MADaxj4lyhoVZQ6jqefY5udlAq/2++Z8F3bPrnHr2e
+      SZpLSGlAUqlfPjU0A60++w2QxQHvjy2e9Xr4QUxLq3LhhTRqMrmiYjaLM6RctYHe1DnrD+n1
+      ekRJRq9dfJ3fNRvU1ulbFg1dx/d9vtvapl6d7QQ3bRB5NlKtwfNOkyipoNbu923mqhz6SwN1
+      lh0YtFj7l/kd7uIv5AAlvl0sejnuY0Ep1C/xpFE6QIkng/F4TBwEZFfWPP8CyqE6b5fcBJYA
+      AAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard 3' width='192'>
+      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
+      QojDP/978Xc/3b+c5s//4LfFyaF58V8/9wWRm+0Sn/u7n4jv/v1XRSKn3p1C30U+88efL27k
+      4mJyekEIIcR/+MRvikBOiPHzB8Wff/Ur4lOf+j0hhComJ4uD3y/9wb8Vrx/YJf7qB6+In371
+      8+LcsF/8/fd+epdqcOeY9k+KvKKK1GyX+PR/+hNx/vWfiP/13GvLv9/1LtBz3/wbXjl4km//
+      3Zd4/WgnFeYCX//2DzjR2cP42AQAyeAI3VE7D64qp8Yi+NyXvkmLS0WVtTz7hf/GP++9N2Yo
+      bzdzoz186Utf4uSx43zpS19iIW+lpkzPX3zu96l++GN4tXn+9ps/4z//h08t5ZCoq63iO19+
+      Fr9xHU8+8iCjx17mjb4Ug6cPIxJ+/vAPP4M/nL6r9bqdVNfW4+8/y//5e3/Gf/n93yGn0XN+
+      /z/xif/tt3jp0Nl77w5QyKbEm4cPiRe+81fiyz/cLYQQ4v/7/H8S+y9cfIyninwmLv7+W98X
+      X/zs50RKVcUffe6zd6fgd4nlO4CaF//x//gtse9EtxBCiKFTe8XHfuNfiz/6o98Ta9feL050
+      jYg/+y+/LX70yuHlvIpSEBNdR8XLh8+Iz37us8J39jXxjZ8fvBvVuCNMdB0Rn/i3/1GEYmkh
+      hBCqWuwxKOkZ8euf+F1xT4wBtn/007itxe1f/OT7dI3N0ds3xrd/+AfkotMcnVT4fzfWL6WW
+      +PkPvs3OX/0dxg/+I//92Wfx1rXftbLfDT79W58EID55jr3nRpF+/E1e+jH88V9+jZdf+DCw
+      wNTUn/LQahu//eJRnswaObnnZ/zuf/3vrKs28cNfHuPzX/gM5157jr/9h5f51O//2d2t0G3k
+      +ee+Rzqr4U8++4es2vo4q4wRXjnaQzYyw85f/3f33kvxQigsLkRwlLmRl2PfvDWNWI6Lk0wm
+      sVjuLR+fe5nL204IhXQ6j9lsvMulurNk0ylUSYvJqL/3DKBEiTvJXR8ElyhxNykZQIkVTckA
+      SqxoSgZQYkVzTzwGLfHeGB8bo67SxVREpbG67KrfD+97lZTsorbczob2DVf81tPVBZJE+4YN
+      V+VbCZSeAn0A+M43v4FOAx/7zd9g7+79tKxupSDMyEqChx56iG9/59v8+9/59xw7dhw5n2Rs
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Indexed Growth' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Miami vs US Housing Burden' width='192'>
+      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
+      5v8DzBlcZrRwwRsAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Price/Income Ratio' width='192'>
+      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
+      6n83nU5OBAAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
